@@ -1,0 +1,24 @@
+.dark-mode{
+    background-color: black;
+    color: white;
+}
+
+.mode{
+    margin: 100px;
+    padding: 20px;
+    border: 2px solid white;
+    border-radius: 10px;
+    color: black;
+    background-color: white;
+    button{
+        background-color: red;
+        padding: 10px;
+        border-radius: 10px;
+        color: white;
+        font-weight: bold;
+    }
+}
+
+body{
+    text-align: center;
+}

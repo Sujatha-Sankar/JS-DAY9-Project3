@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toggle</title>
+    <link rel="stylesheet" href="project3.css">
+</head>
+<body>
+    <section class="mode">
+    <h2>Click on the Button to Change the mode</h2><br><br>
+    <button id="themeToggle">Toggle Theme</button>
+    </section>
+
+    <h2>Hello This Is Light/Dark Mode Toggle</h2>
+
+    <script>
+        document.getElementById("themeToggle").addEventListener("click",function()
+    {
+        document.body.classList.toggle("dark-mode");
+    });
+    </script>
+</body>
+</html>
